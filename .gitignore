@@ -1,0 +1,21 @@
+# Local previews and design comparisons
+/.preview/
+/_design/
+
+# Local tooling and browser test output
+node_modules/
+.cache/
+/playwright-report/
+/test-results/
+
+# Editor and operating system files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
