@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 460" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>One shared workflow with four visitors</title>
+  <defs>
+    <pattern id="mesh" width="72" height="36" patternUnits="userSpaceOnUse" x="22" y="18">
+      <path d="M0 0 72 36M72 0 0 36" stroke="#5081a9" stroke-opacity=".23"/>
+      <circle cx="36" cy="18" r="1.5" fill="#83b1ce" fill-opacity=".5"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset=".38" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="edge"><ellipse cx="310" cy="230" rx="309" ry="228" fill="url(#fade)"/></mask>
+    <linearGradient id="metal">
+      <stop stop-color="#58718a"/><stop offset=".05" stop-color="#243648"/>
+      <stop offset=".37" stop-color="#111929"/><stop offset=".49" stop-color="#36485b"/>
+      <stop offset=".53" stop-color="#192638"/><stop offset=".85" stop-color="#070f1a"/>
+      <stop offset="1" stop-color="#395473"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".6" y2="1">
+      <stop stop-color="white" stop-opacity=".95"/>
+      <stop offset=".38" stop-color="white" stop-opacity=".26"/>
+      <stop offset=".6" stop-color="white" stop-opacity=".03"/>
+      <stop offset="1" stop-color="#000718" stop-opacity=".86"/>
+    </linearGradient>
+    <linearGradient id="bubble" x2=".6" y2="1">
+      <stop stop-color="white"/><stop offset=".32" stop-color="#b2fff1"/>
+      <stop offset=".71" stop-color="#59f6cf"/><stop offset="1" stop-color="#18a999"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <filter id="aura" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <g id="person">
+      <circle cy="-56" r="17"/>
+      <path d="M-32 -8a32 24 0 0 1 64 0Q0 8 -32 -8Z"/>
+    </g>
+    <g id="visitor">
+      <circle cy="-25" r="47" fill="currentColor" opacity=".2" filter="url(#aura)"/>
+      <ellipse cy="11" rx="54" ry="26" fill="url(#metal)" stroke="#526d84"/>
+      <ellipse cy="6" rx="54" ry="26" fill="currentColor" filter="url(#glow)"/>
+      <ellipse cy="6" rx="54" ry="26" fill="url(#metal)" stroke="currentColor" stroke-width="2"/>
+      <ellipse rx="54" ry="26" fill="#0d1b2b" stroke="#70859e"/>
+      <ellipse rx="44" ry="20" fill="currentColor" fill-opacity=".13" stroke="currentColor"/>
+      <use href="#person" fill="currentColor" filter="url(#glow)" opacity=".6"/>
+      <use href="#person" fill="currentColor" stroke="currentColor" stroke-width="2"/>
+      <use href="#person" fill="url(#glass)" stroke="white" stroke-opacity=".65"/>
+    </g>
+    <path id="plate" d="M-105 -8 -17 -52Q0 -60 17 -52L105 -8Q121 0 105 8L17 52Q0 60 -17 52L-105 8Q-121 0 -105 -8Z"/>
+    <path id="rim" d="M-113 0v14q0 4 8 8l88 44q17 8 34 0l88 -44q8 -4 8 -8V0Z"/>
+    <path id="chat" d="M-60 -85q0 -25 25 -25h70q25 0 25 25v31q0 25 -25 25H-4L-32 -8q-5 3 -5 -3v-18q-23 0 -23 -25Z"/>
+    <g id="hub">
+      <ellipse cy="15" rx="107" ry="44" fill="#36ffce" opacity=".32" filter="url(#aura)"/>
+      <use href="#rim" y="23" fill="url(#metal)" stroke="#41747c"/>
+      <use href="#plate" y="23" fill="#0b1d27" stroke="#76ffda" stroke-width="4"/>
+      <use href="#plate" y="23" stroke="#4bffda" stroke-width="5" filter="url(#glow)"/>
+      <use href="#rim" fill="url(#metal)" stroke="#92ceca"/>
+      <use href="#plate" fill="#122739" stroke="#a8cfd6" stroke-width="1.5"/>
+      <use href="#plate" transform="scale(.86)" fill="#071324" stroke="#51f4d0"/>
+      <path d="m-95 18 9 4.5m5 2.5 6 3m5 2.5 6 3m120 4 30 -15" stroke="#62ffd6" stroke-width="3"/>
+      <ellipse rx="54" ry="24" fill="#5cffd4" fill-opacity=".16" stroke="#57ffd6" stroke-dasharray="2 4"/>
+      <ellipse rx="43" ry="18" stroke="#52ffcd" stroke-width="2"/>
+      <ellipse rx="38" ry="14" fill="#5affdb" filter="url(#glow)" opacity=".35"/>
+      <use href="#chat" fill="#3dffcf" filter="url(#aura)" opacity=".42"/>
+      <use href="#chat" x="4" y="5" fill="#117a77" stroke="#86ffea"/>
+      <use href="#chat" fill="url(#bubble)" stroke="#cafff3" stroke-width="2"/>
+      <rect x="-43" y="-93" width="86" height="47" rx="21" fill="#082236" stroke="#26a996"/>
+      <path d="M-15 -75v11m30 -11v11" stroke="#54ffcf" stroke-width="9" filter="url(#glow)"/>
+      <path d="M-15 -75v11m30 -11v11" stroke="#83fff0" stroke-width="7"/>
+    </g>
+    <path id="paths" d="M94 135 526 351M94 351 526 135"/>
+    <g id="signal">
+      <circle r="7" fill="currentColor" filter="url(#glow)"/>
+      <circle r="3.5" fill="white" stroke="currentColor" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <g mask="url(#edge)">
+    <rect width="620" height="460" fill="url(#mesh)"/>
+    <path d="m22 243 288 -144 288 144 -288 144Zm-36 0 324 -162 324 162 -324 162Z" stroke="#487391" stroke-dasharray="4 6"/>
+    <path d="M58 333 310 207 562 333M58 153 310 279 562 153" stroke="#4b6c8d" stroke-opacity=".6"/>
+  </g>
+  <use href="#paths" stroke="#4cf7cf" stroke-width="5" filter="url(#glow)"/>
+  <use href="#paths" stroke="#68fedd" stroke-width="1.7"/>
+  <g color="#5fffd5">
+    <use href="#signal" x="184" y="180"/><use href="#signal" x="416" y="190"/>
+    <use href="#signal" x="196" y="300"/><use href="#signal" x="445" y="310.5"/>
+  </g>
+  <use href="#visitor" x="94" y="135" color="#77baff"/>
+  <use href="#visitor" x="526" y="135" color="#b499ff"/>
+  <use href="#hub" x="310" y="225"/>
+  <use href="#visitor" x="94" y="351" color="#b499ff"/>
+  <use href="#visitor" x="526" y="351" color="#77baff"/>
+</svg>
