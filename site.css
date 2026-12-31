@@ -123,8 +123,7 @@ nav a:hover, .docs:hover, .repo:hover, footer a:hover { color: var(--mint); }
 .actions { gap: 26px; }
 .actions .btn { font-size: 14px; min-height: 41px; padding: 9px 17px; border-radius: 8px; gap: 10px; }
 .repo { color: var(--ink); }
-.repo svg:first-child { width: 20px; height: 20px; }
-.repo svg:last-child { width: 14px; height: 14px; color: var(--muted); margin-left: -3px; }
+.repo svg { width: 20px; height: 20px; }
 #toggle { display: none; }
 
 main { overflow: clip; }
@@ -421,7 +420,6 @@ details p { margin: -5px 10px 23px 0; }
 footer { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 15px 26px; padding-block: 40px; }
 footer .brand { justify-self: start; }
 footer p { font-size: 13px; }
-footer p:last-child { grid-column: 2 / -1; text-align: right; }
 
 @media (max-width: 1150px) {
   :root { --gutter: 5vw; }
@@ -500,7 +498,7 @@ footer p:last-child { grid-column: 2 / -1; text-align: right; }
   .section-row { flex-direction: column; align-items: start; }
   .examples { margin-top: 24px; }
   footer { grid-template-columns: 1fr auto; }
-  footer .brand, footer p, footer p:last-child { grid-column: 1 / -1; text-align: left; }
+  footer .brand, footer p { grid-column: 1 / -1; }
   footer a { justify-self: start; }
 }
 @media (max-width: 560px) {
