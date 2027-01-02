@@ -8,6 +8,9 @@ node_modules/
 /playwright-report/
 /test-results/
 
+# Python virtual env
+.venv/
+
 # Editor and operating system files
 .vscode/
 .idea/
